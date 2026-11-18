@@ -1,3 +1,4 @@
+
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/about";
@@ -7,54 +8,55 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main>
+
+      <main className="w-full min-w-0 overflow-x-hidden">
         <Hero />
 
         <About />
 
-        <section className="py-20 bg-white">
-          <div className="container mx-auto px-6">
-            <div className="text-center mb-12">
-              <h2 className="text-4xl font-bold text-green-800">
+        <section className="w-full bg-white py-12 sm:py-16 lg:py-20">
+          <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+
+            <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-12">
+              <h2 className="text-3xl font-bold text-[#1E462E] sm:text-4xl lg:text-5xl">
                 Nossos Projetos
               </h2>
 
-              <p className="text-gray-600 mt-4 max-w-3xl mx-auto">
+              <p className="mt-4 text-sm leading-relaxed text-[#333333] sm:text-base lg:text-lg">
                 Desenvolvemos soluções sustentáveis para geração de energia
                 renovável e preservação ambiental.
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-gray-50 p-8 rounded-xl shadow-md">
-                <h3 className="text-2xl font-bold text-green-700 mb-4">
-                  Energia Solar
-                </h3>
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
 
-                <p className="text-gray-600">
-                  Sistemas fotovoltaicos para residências, empresas e indústrias.
+              <div className="rounded-xl border-t-4 border-[#4CAF50] bg-[#F4F7F4] p-5 shadow-md transition hover:-translate-y-1 hover:shadow-xl sm:p-7 lg:p-8">
+                <h3 className="mb-3 text-xl font-bold text-[#1E462E] sm:text-2xl">
+                  Economia circular
+                </h3>
+                <p className="text-sm leading-relaxed text-[#333333] sm:text-base">
+                  Trazendo novas utilidades para o descarte industrial retroalimentando a empresa novamente.
                 </p>
               </div>
 
-              <div className="bg-gray-50 p-8 rounded-xl shadow-md">
-                <h3 className="text-2xl font-bold text-green-700 mb-4">
+              <div className="rounded-xl border-t-4 border-[#4CAF50] bg-[#F4F7F4] p-5 shadow-md transition hover:-translate-y-1 hover:shadow-xl sm:p-7 lg:p-8">
+                <h3 className="mb-3 text-xl font-bold text-[#1E462E] sm:text-2xl">
                   Biomassa
                 </h3>
-
-                <p className="text-gray-600">
+                <p className="text-sm leading-relaxed text-[#333333] sm:text-base">
                   Transformação de resíduos orgânicos em energia limpa.
                 </p>
               </div>
 
-              <div className="bg-gray-50 p-8 rounded-xl shadow-md">
-                <h3 className="text-2xl font-bold text-green-700 mb-4">
+              <div className="rounded-xl border-t-4 border-[#4CAF50] bg-[#F4F7F4] p-5 shadow-md transition hover:-translate-y-1 hover:shadow-xl sm:col-span-2 sm:p-7 lg:col-span-1 lg:p-8">
+                <h3 className="mb-3 text-xl font-bold text-[#1E462E] sm:text-2xl">
                   Sustentabilidade
                 </h3>
-
-                <p className="text-gray-600">
+                <p className="text-sm leading-relaxed text-[#333333] sm:text-base">
                   Projetos focados na redução dos impactos ambientais.
                 </p>
               </div>
+
             </div>
           </div>
         </section>

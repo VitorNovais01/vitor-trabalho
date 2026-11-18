@@ -1,48 +1,65 @@
+
 import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="bg-gradient-to-br from-green-900 via-green-700 to-green-500 text-white min-h-screen flex items-center">
-      <div className="container mx-auto px-6">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div>
-            <span className="bg-white/20 px-4 py-2 rounded-full text-sm">
+    <section className="flex min-h-[auto] w-full items-center bg-gradient-to-br from-[#1E462E] via-[#1E462E] to-[#333333] py-16 text-white sm:min-h-[80vh] sm:py-20 lg:min-h-screen">
+
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+
+        <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2 lg:gap-16">
+
+          <div className="text-center md:text-left">
+
+            <span className="inline-block rounded-full border border-[#4CAF50]/50 bg-[#4CAF50]/15 px-4 py-2 text-xs font-semibold text-[#4CAF50] sm:text-sm">
               Energia Sustentável
             </span>
 
-            <h1 className="text-5xl md:text-6xl font-bold mt-6 leading-tight">
+            <h1 className="mt-6 text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl xl:text-6xl">
               Transformando o futuro através da
-              <span className="text-green-200">
+              <span className="text-[#4CAF50]">
                 {" "}Bioenergia
               </span>
             </h1>
 
-            <p className="mt-6 text-lg text-green-100">
+            <p className="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-gray-200 sm:text-base lg:mx-0 lg:text-lg">
               Soluções inovadoras em energia renovável,
               sustentabilidade e responsabilidade ambiental.
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-4">
-              <button className="bg-white text-green-700 px-6 py-3 rounded-lg font-semibold hover:scale-105 transition">
-                Conheça nossos projetos
-              </button>
+            <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row md:justify-start">
 
-              <button className="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-green-700 transition">
+              <a
+                href="/projetos"
+                className="rounded-lg bg-[#4CAF50] px-6 py-3 text-center text-sm font-bold text-[#1E462E] transition hover:scale-105 hover:bg-white sm:text-base"
+              >
+                Conheça nossos projetos
+              </a>
+
+              <a
+                href="/#sobre"
+                className="rounded-lg border border-[#4CAF50] px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#4CAF50] hover:text-[#1E462E] sm:text-base"
+              >
                 Saiba Mais
-              </button>
+              </a>
+
             </div>
           </div>
 
-          <div className="flex justify-center items-center">
+          <div className="flex w-full items-center justify-center">
+
             <Image
               src="/logo-bioenergy.png"
               alt="Logo Bioenergy"
               width={550}
               height={550}
               priority
-              className="w-full max-w-lg h-auto object-contain drop-shadow-2xl"
+              sizes="(max-width: 768px) 75vw, (max-width: 1024px) 45vw, 550px"
+              className="h-auto w-full max-w-[280px] object-contain drop-shadow-2xl sm:max-w-sm lg:max-w-lg"
             />
+
           </div>
+
         </div>
       </div>
     </section>
