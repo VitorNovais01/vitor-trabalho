@@ -11,7 +11,6 @@ export default function Navbar() {
         <div className="flex gap-6">
           <Link href="/">Home</Link>
           <Link href="/blog">Blog</Link>
-          <Link href="/projetos">Projetos</Link>
           <Link href="/contato">Contato</Link>
         </div>
       </div>
