@@ -23,8 +23,8 @@ export default function Navbar() {
             Blog
           </Link>
 
-          <Link href="/projetos" className="transition hover:text-[#4CAF50]">
-            Projetos
+          <Link href="/portifolio" className="transition hover:text-[#4CAF50]">
+            Portifólio
           </Link>
 
           <Link href="/contato" className="transition hover:text-[#4CAF50]">
