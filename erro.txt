@@ -20,8 +20,6 @@
 Route (app)
 ┌ ○ /
 ├ ○ /_not-found
-├ ○ /blog
-├ ƒ /blog/[slug]
 ├ ○ /contato
 └ ○ /projetos
 
